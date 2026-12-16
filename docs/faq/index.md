@@ -14,6 +14,8 @@
 
 Only one P2P network can be created.
 
+---
+
 ### Why is there an issue refreshing service websites after setting the Travel node to use the internet exit?
 
 * After setting the exit node, the network may briefly disconnect, preventing devices from accessing service websites and the internet. Please wait for up to one minute for the connection to restore.
