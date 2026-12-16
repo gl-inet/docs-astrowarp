@@ -1,5 +1,9 @@
 # Quick start
 
+> **Note**: Due to business adjustments, AstroWarp has been integrated into the web Admin Panel of GL.iNet routers and renamed to GoodPAS since firmware v4.11. See [GoodPAS](https://docs.gl-inet.com/router/en/4/interface_guide/goodpas_4.11/){target="_blank"} for details.
+
+This article applies only to the legacy standalone AstroWarp platform.
+
 ## Preparation
 
 ### Check model and version
@@ -28,35 +32,29 @@ Ensure that your router model and firmware support AstroWrap.
 | Opal (GL-SFT1200)             | [4.8.0 or higher](https://dl.gl-inet.com/router/sft1200/stable){target="_blank"}    |
 | Beryl (GL-MT1300)             | [4.9.0 or higher](https://dl.gl-inet.com/router/be10000/stable){target="_blank"}    |
 
-**Note**: Some models now have AstroWarp integrated in the web Admin Panel, allowing quick device pairing and networking via dynamic codes without registration or login. See [here](https://docs.gl-inet.com/router/en/4/interface_guide/astrowarp/){target="_blank"} for details.
-
-The integrated AstroWarp and standalone AstroWarp platform are incompatible and cannot be enabled at the same time.
-
 ### Router initial setup
 
-To begin with, please complete the GL.iNet router initial setup by following [this tutorial](https://docs.gl-inet.com/router/en/4/faq/first_time_setup/){target="_blank"}.
+To begin with, complete the GL.iNet router initial setup by following [this tutorial](https://docs.gl-inet.com/router/en/4/faq/first_time_setup/){target="_blank"}.
 
 ### Enable Cloud services
 
-Please follow the steps below to enable Cloud services before using AstroWarp.
+1. Log in to your router's web Admin Panel and navigate to **CLOUD SERVICES** -> **AstroWarp**. Click **Get Started** and a window will appear in the top right corner. Click **Enable** to activate Cloud Services.
 
-**Step 1:** Log in to the router's web admin panel ([http://192.168.8.1](http://192.168.8.1){target="_blank"}) and navigate to **CLOUD SERVICES** -> **AstroWarp**. Click on **Get Started**. A Cloud Services window will appear in the top right corner. Click **Enable** to activate Cloud Services.
+    ![enable cloud service](https://static.gl-inet.com/docs/astrowarp/quick_start/1.png){class="glboxshadow"}
 
-![enable cloud service](https://static.gl-inet.com/docs/astrowarp/quick_start/1.png){class="glboxshadow"}
+2. Log in with your glinet account.
 
-**Step 2**: Log in with your glinet account.
+    ![log in cloud](https://static.gl-inet.com/docs/astrowarp/quick_start/2.png){class="glboxshadow gl-60-desktop"}
 
-![log in cloud](https://static.gl-inet.com/docs/astrowarp/quick_start/2.png){class="glboxshadow gl-60-desktop"}
+    If you don't have an account yet, click **Sign Up** to create one and complete the login process.
 
-If you don't have an account yet, click **Sign Up** to create one and complete the login process.
+    ![create account](https://static.gl-inet.com/docs/astrowarp/quick_start/3.png){class="glboxshadow gl-80-desktop"}
 
-![create account](https://static.gl-inet.com/docs/astrowarp/quick_start/3.png){class="glboxshadow gl-80-desktop"}
+3. Click **Get Started** to enable AstroWarp.
 
-**Step 3**: Click **Get Started** to enable AstroWarp.
+    ![enable astrowarp](https://static.gl-inet.com/docs/astrowarp/quick_start/4.png){class="glboxshadow"}
 
-![enable astrowarp](https://static.gl-inet.com/docs/astrowarp/quick_start/4.png){class="glboxshadow"}
-
-Note: Each router in your AstroWarp network must be logged in to the same glinet account.
+    Note: Each router in your AstroWarp network must be logged in to the same glinet account.
 
 ### Connect device to the router
 
@@ -70,29 +68,27 @@ If your devices are already in the existing network, simply add the router to th
 
 ### Log in to AstroWarp
 
-Use your glinet account to log in to AstroWarp.
+Use your glinet account to [log in to AstroWarp](https://my.astrowarp.net/){target="_blank"} ([https://my.astrowarp.net/](https://my.astrowarp.net/){target="_blank"}).
 
 ![log in AstroWarp](https://static.gl-inet.com/docs/astrowarp/quick_start/7.png){class="glboxshadow gl-60-desktop"}
 
 ## Creating Network
 
-**Step 1**: Set a Network name.
+1. Set a Network name.
 
-![](https://static.gl-inet.com/docs/astrowarp/quick_start/8.jpg){class="glboxshadow"}
+    ![create a network](https://static.gl-inet.com/docs/astrowarp/quick_start/8.jpg){class="glboxshadow"}
 
-**Step 2**: Select your server location, router, and plan.
+2. Select your server location, router, and plan.
 
-![](https://static.gl-inet.com/docs/astrowarp/quick_start/9.png){class="glboxshadow"}
+    ![set up your network](https://static.gl-inet.com/docs/astrowarp/quick_start/9.png){class="glboxshadow"}
 
-**Step 3**: Select your plan.
+3.  Select your plan. If you choose a paid plan, proceed to the payment page to complete the transaction.
 
-![](https://static.gl-inet.com/docs/astrowarp/quick_start/10.png){class="glboxshadow" width="600"}
+    ![select a plan](https://static.gl-inet.com/docs/astrowarp/quick_start/10.png){class="glboxshadow" width="600"}
 
-If you choose a paid plan, proceed to the payment page to complete the transaction.
+4. Once the steps are completed, the page will display a network topology, confirming that your network has been set up successfully.
 
-**Step 4**: Once the steps are completed, the following topology diagram will be displayed, confirming that the basic network has been set up successfully.
-
-![](https://static.gl-inet.com/docs/astrowarp/quick_start/12.png){class="glboxshadow"}
+    ![topology](https://static.gl-inet.com/docs/astrowarp/quick_start/12.png){class="glboxshadow"}
 
 ## Router Node Management
 
